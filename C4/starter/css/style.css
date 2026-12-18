@@ -1,0 +1,23 @@
+body {
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #fffaf7;
+}
+
+h1,
+h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: #8c2f4b;
+}
+
+.price {
+  font-weight: 700;
+  color: #8c2f4b;
+}
+
+footer {
+  font-size: 14px;
+  text-align: center;
+}

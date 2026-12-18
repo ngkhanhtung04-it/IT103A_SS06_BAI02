@@ -1,0 +1,45 @@
+body {
+  font-family: serif, Georgia;
+  font-size: 18px;
+  color: #1a3c5e;
+  background-color: #fffaf0;
+}
+
+h1 {
+  color: #1a3c5e;
+  text-align: center;
+}
+
+h2 {
+  color: #1a3c5e;
+  text-align: center;
+}
+
+h1,
+h2 {
+  font-family: "Lora", Georgia, serif;
+}
+
+p {
+  color: #999;
+}
+
+.price {
+  font-weight: 700;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+ul li {
+  border-bottom: 1px solid #1a3c5e;
+}
+
+#gio-mo-cua p {
+  color: #555;
+}
+
+.canh-bao {
+  color: #b22222;
+}
